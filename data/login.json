@@ -1,0 +1,7 @@
+{
+  "url": "https://dev1.ddyy123.cn//addons/cms/api.login/mobilelogin",
+  "mobile": "15896718414",
+  "captcha": "",
+  "expect_result": "登录成功",
+  "status_code": 200
+}

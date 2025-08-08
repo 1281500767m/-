@@ -1,0 +1,21 @@
+# Python虚拟环境
+venv/
+env/
+*.env
+
+# 缓存与日志
+__pycache__/
+*.py[cod]
+*$py.class
+logs/
+
+# 依赖包
+dist/
+build/
+*.egg-info/
+
+# 编辑器配置（可选）
+.idea/
+.vscode/
+*.swp
+*.swo
